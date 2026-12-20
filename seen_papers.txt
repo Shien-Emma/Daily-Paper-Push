@@ -2839,3 +2839,7 @@ https://www.biorxiv.org/content/10.64898/2026.12.18.772792v1?rss=1
 https://www.biorxiv.org/content/10.64898/2026.12.18.775118v1?rss=1
 https://www.biorxiv.org/content/10.64898/2026.12.17.775027v1?rss=1
 https://www.sciencedirect.com/science/article/pii/S0966842X26003458?dgcid=rss_sd_all
+https://link.springer.com/article/10.1186/s40168-026-02603-6
+https://link.springer.com/article/10.1186/s40168-026-02587-3
+https://www.nature.com/articles/s43247-026-04265-6
+https://www.nature.com/articles/s43247-026-04290-5
