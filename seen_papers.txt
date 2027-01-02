@@ -2917,3 +2917,6 @@ https://www.biorxiv.org/content/10.64898/2026.12.24.776685v1?rss=1
 https://www.biorxiv.org/content/10.64898/2026.12.29.777310v1?rss=1
 https://www.biorxiv.org/content/10.64898/2026.12.29.777348v1?rss=1
 https://www.biorxiv.org/content/10.64898/2026.12.30.777486v1?rss=1
+https://www.nature.com/articles/s41564-026-02552-8
+https://www.biorxiv.org/content/10.64898/2026.12.30.777600v1?rss=1
+https://www.nature.com/articles/s43247-026-04333-x
